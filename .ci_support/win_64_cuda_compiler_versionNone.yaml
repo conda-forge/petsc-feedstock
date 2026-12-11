@@ -11,7 +11,7 @@ channel_targets:
 cuda_compiler_version:
 - None
 impi_devel:
-- 2021.16.0
+- 2021.19.0
 mpi:
 - impi
 mpich:
