@@ -58,10 +58,11 @@ python ./configure \
   --with-cc="$PETSC_DIR/lib/petsc/bin/win32fe/win32fe.exe cl" \
   --with-ar="$PETSC_DIR/lib/petsc/bin/win32fe/win32fe.exe lib" \
   --with-ranlib="$build_prefix/Library/usr/bin/true.exe" \
-  --with-cxx=0 \
+  --with-cxx="$PETSC_DIR/lib/petsc/bin/win32fe/win32fe.exe cl" \
   --with-fc=0 \
   --with-debugging=0 \
   --COPTFLAGS="-O2" \
+  --CXXOPTFLAGS="-O2" \
   --with-shared-libraries=1 \
   --with-scalar-type=real \
   --with-64-bit-indices=0 \
