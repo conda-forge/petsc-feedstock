@@ -33,7 +33,7 @@ libblas:
 libcholmod:
 - '5'
 libhwloc:
-- 2.13.0
+- 2.15.0
 libklu:
 - '2'
 liblapack:
