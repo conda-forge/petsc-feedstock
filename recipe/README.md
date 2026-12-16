@@ -1,6 +1,7 @@
 Windows builds use MSVC through PETSc's win32fe wrappers, conda-packaged MSYS2
 build tools, Intel MPI, and pthreads OpenBLAS. They produce native Windows DLLs;
-MSYS2 is only a build dependency. The Windows variant is CPU-only, real scalar,
+MSYS2 is only a build dependency. Both C and C++ compilers are enabled through
+win32fe; the Windows variant is CPU-only, real scalar,
 double precision, with 32-bit indices. Fortran bindings and the optional solver,
 HDF5, and FFTW integrations enabled on Unix are not included on Windows.
 

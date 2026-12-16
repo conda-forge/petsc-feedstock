@@ -29,6 +29,13 @@ if not exist "%PREFIX%\Library\bin\libpetsc.dll" (
   exit /b 1
 )
 
+rem Verify PETSc itself was configured with C++, beyond consumer compatibility.
+findstr /b /x /c:"#define PETSC_HAVE_CXX 1" "%PREFIX%\Library\include\petscconf.h" >nul
+if errorlevel 1 (
+  echo PETSc was configured without a C++ compiler
+  exit /b 1
+)
+
 pkg-config --validate PETSc
 if errorlevel 1 exit /b 1
 pkg-config --cflags PETSc >nul

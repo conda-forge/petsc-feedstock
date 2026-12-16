@@ -63,6 +63,7 @@ build:
 requirements:
   build:
     - ${{ compiler('c') }}
+    - ${{ compiler('cxx') }}
     - ${{ stdlib('c') }}
     - if: win
       then:
@@ -78,7 +79,6 @@ requirements:
         - m2-gawk
     - if: not win
       then:
-        - ${{ compiler('cxx') }}
         - ${{ compiler('fortran') }}
         - if: with_cuda
           then: ${{ compiler('cuda') }}
@@ -223,6 +223,7 @@ tests:
             - impi-devel
             - libopenblas * pthreads_*
             - ${{ compiler('c') }}
+            - ${{ compiler('cxx') }}
         script:
           file: run_test_win.bat
 
