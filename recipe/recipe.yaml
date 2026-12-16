@@ -49,7 +49,7 @@ source:
 build:
   number: ${{ build }}
   string: ${{ build_prefix }}_h${{ hash }}_${{ build }}
-  skip: win and (mpi != 'impi' or scalar != 'real' or cuda_compiler_version != 'None')
+  skip: win and (mpi != 'impi' or cuda_compiler_version != 'None')
   script:
     file: build${{ ".bat" if win else ".sh" }}
   variant:

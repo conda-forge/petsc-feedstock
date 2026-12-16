@@ -1,8 +1,0 @@
-mpi:
-  - mpich  # [not win]
-  - openmpi  # [not win]
-  - impi  # [win]
-
-scalar:
-  - real
-  - complex  # [not win]
