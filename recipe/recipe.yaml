@@ -67,7 +67,7 @@ requirements:
     - ${{ stdlib('c') }}
     - if: win
       then:
-        - python 3.12.*
+        - python 3.*
         - m2-bash
         - m2-make
         - m2-diffutils
@@ -91,7 +91,7 @@ requirements:
         - diffutils
         - make
         - pkg-config
-        - python 3.12.*
+        - python 3.*
         - gnuconfig
         - if: mpi == 'openmpi' and build_platform != target_platform
           then: ${{ mpi }}
