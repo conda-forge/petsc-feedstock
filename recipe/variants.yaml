@@ -1,0 +1,11 @@
+mpi:
+  - if: unix
+    then: mpich
+  - if: unix
+    then: openmpi
+  - if: win
+    then: impi
+
+scalar:
+  - real
+  - complex
