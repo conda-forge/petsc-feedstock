@@ -601,7 +601,7 @@ jobs:
           - CONFIG: osx_arm64_hdf51.14.6mpimpichscalarcomplex
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -612,7 +612,7 @@ jobs:
           - CONFIG: osx_arm64_hdf51.14.6mpimpichscalarreal
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -623,7 +623,7 @@ jobs:
           - CONFIG: osx_arm64_hdf51.14.6mpiopenmpiscalarcomplex
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -634,7 +634,7 @@ jobs:
           - CONFIG: osx_arm64_hdf51.14.6mpiopenmpiscalarreal
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -645,7 +645,7 @@ jobs:
           - CONFIG: osx_arm64_hdf52mpimpichscalarcomplex
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -656,7 +656,7 @@ jobs:
           - CONFIG: osx_arm64_hdf52mpimpichscalarreal
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -667,7 +667,7 @@ jobs:
           - CONFIG: osx_arm64_hdf52mpiopenmpiscalarcomplex
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -678,7 +678,7 @@ jobs:
           - CONFIG: osx_arm64_hdf52mpiopenmpiscalarreal
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
