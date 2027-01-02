@@ -2,8 +2,8 @@ schema_version: 1
 
 context:
   name: petsc
-  version: "3.26.2"
-  build: 4
+  version: "3.26.3"
+  build: 0
   # these variables should all be overridden in variant files
   # but default values are sometimes needed for conda-smithy rerender
   mpi: ${{ mpi | default('mpich') }}
@@ -29,7 +29,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 991dfb273ffa2c31d0730c5066ef1a733ffb6bd8c865474ca8bf107caf1d34ca
+  sha256: 9b172988baf7c66ed05365528c45f872265a1ca7a0ee1cffa5e7e9c9afacf260
   patches:
     - ignore-not-invalid.patch
     - no-cppflags-in-pkgconfig-cflags.patch
